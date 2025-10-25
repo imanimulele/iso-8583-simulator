@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE isopackager [
+        <!ELEMENT isopackager (isofield+)>
+        <!ELEMENT isofield EMPTY>
+        <!ATTLIST isofield
+                id CDATA #REQUIRED
+                length CDATA #REQUIRED
+                name CDATA #REQUIRED
+                class CDATA #REQUIRED>
+        ]>
+<isopackager>
+    <isofield id="0"  length="4"  name="Message Type Indicator" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="1"  length="16" name="Bitmap" class="org.jpos.iso.IFB_BITMAP"/>
+    <isofield id="2"  length="19" name="Primary Account Number" class="org.jpos.iso.IFB_LLNUM"/>
+    <isofield id="3"  length="6"  name="Processing Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="4"  length="12" name="Transaction Amount" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="6" length="12" name="Cardholder Billing Amount" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="7"  length="10" name="Transmission Date &amp; Time" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="11" length="6"  name="System Trace Audit Number" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="12" length="6"  name="Local Time" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="13" length="4"  name="Local Date" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="15" length="4"  name="Settlement Date" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="18" length="4"  name="Merchant Type" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="19" length="3"  name="Acquiring Institution Country Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="20" length="3"  name="POS Condition Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="22" length="3"  name="POS Entry Mode" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="23" length="3"  name="Card Sequence Number" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="25" length="2"  name="POS Condition Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="26" length="2"  name="POS PIN Capture Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="27" length="8"  name="Transaction Fee Amount" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="28" length="8"  name="Transaction Processing Fee" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="32" length="11" name="Acquiring Institution ID Code" class="org.jpos.iso.IFB_LLNUM"/>
+    <isofield id="35" length="37" name="Track 2 Data" class="org.jpos.iso.IFB_LLCHAR"/>
+    <isofield
+            id="36"
+            name="Track 3 Data"
+            length="99"
+            class="org.jpos.iso.IFB_LLCHAR"/>
+    <isofield id="37" length="12" name="Retrieval Reference Number" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="38" length="6"  name="Authorization Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="39" length="2"  name="Response Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="41" length="8"  name="Terminal ID" class="org.jpos.iso.IF_CHAR"/>
+    <isofield id="42" length="15" name="Card Acceptor ID" class="org.jpos.iso.IF_CHAR"/>
+    <isofield id="43" length="40" name="Card Acceptor Name/Location" class="org.jpos.iso.IF_CHAR"/>
+    <isofield
+            id="44"
+            name="Additional Response Data"
+            length="99"
+            class="org.jpos.iso.IFB_LLCHAR"/>
+
+    <isofield id="48" length="99" name="Additional Data" class="org.jpos.iso.IFB_LLCHAR"/>
+    <isofield id="49" length="3"  name="Currency Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="50" length="3"  name="Settlement Currency Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="51" length="3"  name="Cardholder Billing Currency Code" class="org.jpos.iso.IFB_NUMERIC"/>
+    <isofield id="52" length="16" name="PIN Data" class="org.jpos.iso.IFB_BINARY"/>
+    <isofield id="53" length="16" name="Security Related Control Information" class="org.jpos.iso.IFB_NUMERIC"/>
+
+</isopackager>
